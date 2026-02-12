@@ -1,0 +1,5 @@
+{
+  "name": "Thai Key Fixer",
+  "description": "A tool to convert gibberish text typed in the wrong keyboard layout between Thai and English.",
+  "requestFramePermissions": []
+}
